@@ -1,0 +1,9 @@
+{
+  "id": "word-peek",
+  "name": "Word Peek",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Look up words in your own offline MDX/MDD dictionaries by hovering or selecting them while you read.",
+  "author": "Elon Sun",
+  "isDesktopOnly": true
+}

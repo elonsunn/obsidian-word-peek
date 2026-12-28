@@ -1,0 +1,34 @@
+{
+  "name": "obsidian-word-peek",
+  "version": "1.0.0",
+  "description": "Look up words in your own offline MDX/MDD dictionaries by hovering or selecting them while you read.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs --watch",
+    "build": "tsc && node esbuild.config.mjs",
+    "test": "node test/run.mjs",
+    "lint": "eslint src manifest.json"
+  },
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "dompurify": "^3.5.2",
+    "js-mdict": "6.0.8"
+  },
+  "devDependencies": {
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.43.13",
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^26.6.12",
+    "builtin-modules": "^5.5.0",
+    "esbuild": "^0.28.2",
+    "eslint": "^9.39.5",
+    "eslint-plugin-obsidianmd": "^0.6.0",
+    "obsidian": "^1.16.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "~5.9",
+    "typescript-eslint": "^8.77.0"
+  },
+  "private": true
+}
