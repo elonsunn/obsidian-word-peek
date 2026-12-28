@@ -9,6 +9,8 @@ Read in a foreign language without leaving your note. Hover a word, or select it
 - Finds base forms ("running" finds "run") when a word has no entry of its own.
 - Editing view and reading view. Chinese and Japanese word boundaries are recognised.
 
+    ![Example](image.png)
+
 ## Getting started
 
 Word Peek does not include any dictionary. You need your own `.mdx` files.
